@@ -1,0 +1,5 @@
+cohort,metric,group1,n1,median1,group2,n2,median2,p_two_sided
+Pan-cancer,pct_mut_or_amp,DUBs,99,1.6977579558636784,Oncogenes,54,2.6032500518301385,1.4432124434237843e-4
+Pan-cancer,pct_mut_or_amp,DUBs,99,1.6977579558636784,All genes,23136,1.3166500002109678,1.7334635913357488e-5
+Squamous cell carcinoma,pct_mut_or_amp,DUBs,99,1.5478773317076377,Oncogenes,27,5.091594795383503,2.1738001935327473e-9
+Squamous cell carcinoma,pct_mut_or_amp,DUBs,99,1.5478773317076377,All genes,22611,1.2361263022000681,7.728503572139722e-4
